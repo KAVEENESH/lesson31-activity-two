@@ -1,0 +1,18 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: gray;
+    font-family: Courier;
+}
+.m-heading {
+    font-family: "roboto slab";
+}
+.navigation-link{
+    border: 2px solid transparent;
+}
+.navigation-link:hover{
+    text-decoration: none;
+    border-bottom: 2px solid yellow;
+    transition: 0.5 ease;
+}
